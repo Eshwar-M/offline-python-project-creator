@@ -1,0 +1,13 @@
+opencv-python
+numpy
+pillow
+scikit-image
+PySide6
+pandas
+matplotlib
+scipy
+scikit-learn
+pytest
+requests
+PyYAML
+tqdm
