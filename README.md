@@ -36,10 +36,6 @@ offline-python-project-creator/
     └── verify_install.py
 ```
 
-The wheel files are **not** committed to this repository. They can be large and may vary by Python version and platform. Keep them in a separate local folder or publish them as a separate release/artifact if appropriate.
-
----
-
 ## 1. Install Python
 
 1. Install a standard 64-bit Python build from the [official Python downloads page](https://www.python.org/downloads/).
@@ -53,7 +49,7 @@ where python
 python -m venv --help
 ```
 
-Use one consistent Python installation for downloading wheels and creating projects. An existing Anaconda installation is not required.
+Use one consistent Python installation for downloading wheels and creating projects.
 
 ### Confirm virtual environments work
 
