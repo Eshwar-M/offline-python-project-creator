@@ -1,0 +1,20 @@
+# Offline packages
+packages/wheels/
+*.whl
+*.tar.gz
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.log
